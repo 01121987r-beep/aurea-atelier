@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1800" viewBox="0 0 800 800" fill="none">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="800" y2="800"><stop stop-color="#e9e2d6"/><stop offset="1" stop-color="#f7f2eb"/></linearGradient>
+<radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(650 120) rotate(135) scale(260 200)"><stop stop-color="#c8a97e" stop-opacity="0.34"/><stop offset="1" stop-color="#c8a97e" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<rect width="800" height="800" fill="url(#glow)"/>
+<rect x="18" y="18" width="764" height="764" rx="28" stroke="rgba(23,23,23,0.08)"/>
+
+<rect x="120" y="70" width="250" height="620" rx="28" fill="rgba(255,255,255,0.42)" stroke="rgba(23,23,23,0.08)"/>
+<rect x="430" y="120" width="250" height="520" rx="28" fill="rgba(23,23,23,0.05)"/>
+<circle cx="245" cy="220" r="62" fill="#c8a97e" fill-opacity="0.75"/>
+<rect x="180" y="280" width="130" height="240" rx="60" fill="#c8a97e" fill-opacity="0.88"/>
+<circle cx="555" cy="230" r="62" fill="#171717" fill-opacity="0.10"/>
+<rect x="490" y="290" width="130" height="220" rx="58" fill="#171717" fill-opacity="0.13"/>
+
+<text x="90" y="92" fill="#171717" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">LOOKBOOK</text>
+<text x="90" y="135" fill="#171717" font-family="Georgia, serif" font-size="42" font-weight="600">Look 02</text>
+</svg>

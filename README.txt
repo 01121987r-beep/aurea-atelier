@@ -1,0 +1,1 @@
+AUREA Atelier demo con assets locali inclusi.

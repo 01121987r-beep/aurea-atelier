@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUREA Atelier | Luxury Minimal Fashion</title>
+  <meta name="description" content="AUREA Atelier, fashion brand demo in stile luxury minimal per portfolio web developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo">AUREA</a>
+
+      <nav class="desktop-nav">
+        <a href="#collection">Collezione</a>
+        <a href="#story">Brand</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#contact">Contatti</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav id="mobileMenu" class="mobile-nav">
+      <a href="#collection">Collezione</a>
+      <a href="#story">Brand</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#contact">Contatti</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal visible">
+          <span class="eyebrow">Luxury minimal fashion</span>
+          <h1>Eleganza contemporanea, taglio essenziale.</h1>
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-primary">Scopri la collezione</a>
+            <a href="#story" class="btn btn-secondary">Il brand</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <img src="assets/hero-fashion.jpeg" alt="Hero fashion AUREA Atelier">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nuova collezione</span>
+          <h2>Pezzi essenziali, dettagli forti.</h2>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card reveal">
+            <div class="product-media">
+              <span class="badge">New in</span>
+              <img src="assets/product1.jpeg" alt="Blazer sartoriale">
+            </div>
+            <div class="product-body">
+              <h3>Blazer Sartoriale</h3>
+              <p class="price">€320</p>
+              <button class="product-link buy-btn" data-product="Blazer Sartoriale" data-price="320">
+                Acquista
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <span class="badge">Capsule</span>
+              <img src="assets/product2.jpeg" alt="Camicia seta">
+            </div>
+            <div class="product-body">
+              <h3>Camicia Seta</h3>
+              <p class="price">€180</p>
+              <button class="product-link buy-btn" data-product="Camicia Seta" data-price="180">
+                Acquista
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <span class="badge">Best seller</span>
+              <img src="assets/product3.jpeg" alt="Pantalone tailored">
+            </div>
+            <div class="product-body">
+              <h3>Pantalone Tailored</h3>
+              <p class="price">€240</p>
+              <button class="product-link buy-btn" data-product="Pantalone Tailored" data-price="240">
+                Acquista
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <span class="badge">Limited</span>
+              <img src="assets/product4.jpeg" alt="Cappotto lungo">
+            </div>
+            <div class="product-body">
+              <h3>Cappotto Lungo</h3>
+              <p class="price">€520</p>
+              <button class="product-link buy-btn" data-product="Cappotto Lungo" data-price="520">
+                Acquista
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="story">
+      <div class="container brand-grid">
+        <div class="brand-media reveal">
+          <img src="assets/brand.jpeg" alt="Il nostro atelier">
+        </div>
+
+        <div class="brand-copy reveal">
+          <span class="eyebrow">Brand story</span>
+          <h2>L'atelier come linguaggio visivo.</h2>
+          <p>AUREA nasce dall'incontro tra sartorialità italiana e sensibilità contemporanea. Ogni capo è progettato per durare nel tempo, con materiali selezionati e una ricerca costante dell'equilibrio tra struttura e leggerezza.</p>
+          <p>Questa sezione è pensata per mostrare una presentazione editoriale del brand, ideale per un portfolio che voglia comunicare eleganza e cura del dettaglio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lookbook">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Lookbook</span>
+          <h2>Una campagna visiva pulita e sofisticata.</h2>
+        </div>
+
+        <div class="lookbook-grid">
+          <figure class="lookbook-item reveal"><img src="assets/look1.jpeg" alt="Look 01"></figure>
+          <figure class="lookbook-item reveal"><img src="assets/look2.jpeg" alt="Look 02"></figure>
+          <figure class="lookbook-item reveal"><img src="assets/look3.jpeg" alt="Look 03"></figure>
+          <figure class="lookbook-item reveal"><img src="assets/look4.jpeg" alt="Look 04"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter-section" id="contact">
+      <div class="container newsletter-box reveal">
+        <span class="eyebrow">Newsletter</span>
+        <h2>Ricevi anteprime, nuove capsule e aggiornamenti dal brand.</h2>
+        <p>Una CTA finale elegante che mostra conversion design e form minimal.</p>
+
+        <form class="newsletter-form">
+          <input type="email" placeholder="La tua email" aria-label="Email">
+          <button type="submit">Iscriviti</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>AUREA</h3>
+        <p>Luxury minimal fashion brand demo.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <p>info@aureaatelier.com</p>
+      </div>
+      <div>
+        <h4>Seguici</h4>
+        <p>Instagram · Pinterest</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="cart-toggle" id="cartToggle" type="button">
+    Carrello (<span id="cartCount">0</span>)
+  </button>
+
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>Carrello</h3>
+      <button type="button" class="cart-close" id="cartClose">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Il carrello è vuoto.</p>
+    </div>
+
+    <div class="cart-footer">
+      <strong>Totale: €<span id="cartTotal">0</span></strong>
+      <button type="button" class="checkout-btn" id="checkoutBtn">Procedi con l'ordine</button>
+    </div>
+  </div>
+
+  <div class="modal" id="productModal">
+    <div class="modal-overlay" data-close="true"></div>
+
+    <div class="modal-box">
+      <button class="modal-close" type="button" data-close="true">×</button>
+
+      <h3 id="modalProductName">Prodotto</h3>
+      <p class="modal-price">Prezzo: €<span id="modalProductPrice">0</span></p>
+
+      <form id="buyForm" class="buy-form">
+        <div class="form-group">
+      
+        </div>
+
+        <div class="form-group">
+          <label for="buyerSize">Taglia</label>
+          <select id="buyerSize" required>
+            <option value="">Seleziona</option>
+            <option value="XS">XS</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="buyerColor">Colore</label>
+          <select id="buyerColor" required>
+            <option value="">Seleziona</option>
+            <option value="Nero">Nero</option>
+            <option value="Bianco">Bianco</option>
+            <option value="Beige">Beige</option>
+            <option value="Grigio">Grigio</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary buy-submit">Aggiungi al carrello</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="checkoutModal">
+    <div class="modal-overlay" data-checkout-close="true"></div>
+
+    <div class="modal-box">
+      <button class="modal-close" type="button" data-checkout-close="true">×</button>
+
+      <h3>Procedi con l'ordine</h3>
+      <p class="modal-price">Controlla il riepilogo e inserisci i tuoi dati.</p>
+
+      <div class="checkout-summary" id="checkoutSummary">
+        <p>Nessun prodotto nel carrello.</p>
+      </div>
+
+      <form id="checkoutForm" class="buy-form">
+        <div class="form-group">
+          <label for="orderName">Nome e cognome</label>
+          <input type="text" id="orderName" required>
+        </div>
+
+        <div class="form-group">
+          <label for="orderEmail">Email</label>
+          <input type="email" id="orderEmail" required>
+        </div>
+
+        <div class="form-group">
+          <label for="orderAddress">Indirizzo</label>
+          <input type="text" id="orderAddress" required>
+        </div>
+
+        <div class="form-group">
+          <label for="orderNotes">Note</label>
+          <textarea id="orderNotes" rows="4" placeholder="Richieste particolari, consegna, dettagli aggiuntivi"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary buy-submit">Conferma ordine</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
